@@ -3,3 +3,4 @@ Note that download links expire after 14 days. Newest builds are always located 
 ***
 | Date | Commit | Link |
 |:-------------:|:-------------:|:-----:|  
+| 10-29-2017 19:42:52 | [bac2bea](https://github.com/martinrotter/textilosaurus/commit/bac2bea) | [transfer.sh](https://transfer.sh/uiz8e/textilosaurus-bac2bea-linux64.AppImage) |  
