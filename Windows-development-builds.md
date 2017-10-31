@@ -3,3 +3,5 @@ Note that download links expire after 14 days. Newest builds are always located 
 ***
 | Date | Commit | Link |
 |:-------------:|:-------------:|:-----:|  
+| 10-31-2017 09:46:22 UTC | [16a34d0](https://github.com/martinrotter/textilosaurus/commit/16a34d0) | [transfer.sh (7z)](https://transfer.sh/1f5Mw/textilosaurus-0.0.1-16a34d0-win64.7z) |  
+| 10-31-2017 09:46:29 UTC | [16a34d0](https://github.com/martinrotter/textilosaurus/commit/16a34d0) | [transfer.sh (exe)](https://transfer.sh/4zNUx/textilosaurus-0.0.1-16a34d0-win64.exe) |  
