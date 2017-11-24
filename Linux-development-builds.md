@@ -207,3 +207,4 @@ Note that download links expire after 14 days. Newest builds are always located 
 | 11-24-2017 10:49:49 | [71ac4a1](https://github.com/martinrotter/textilosaurus/commit/71ac4a1) | [transfer.sh](https://transfer.sh/TTVWz/textilosaurus-71ac4a1-linux64.AppImage) |  
 | 11-24-2017 11:23:25 | [549bdb5](https://github.com/martinrotter/textilosaurus/commit/549bdb5) | [transfer.sh](https://transfer.sh/UCPym/textilosaurus-549bdb5-linux64.AppImage) |  
 | 11-24-2017 11:41:37 | [a72feea](https://github.com/martinrotter/textilosaurus/commit/a72feea) | [transfer.sh](https://transfer.sh/PNe5Q/textilosaurus-a72feea-linux64.AppImage) |  
+| 11-24-2017 20:20:46 | [cec9dbe](https://github.com/martinrotter/textilosaurus/commit/cec9dbe) | [transfer.sh](https://transfer.sh/fsw0t/textilosaurus-cec9dbe-linux64.AppImage) |  
