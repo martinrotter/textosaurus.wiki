@@ -83,3 +83,5 @@ Note that download links expire after 14 days. Newest builds are always located 
 | 12-06-2017 06:32:53 UTC | [0e93b8d](https://github.com/martinrotter/textilosaurus/commit/0e93b8d) | [transfer.sh (exe)](https://transfer.sh/svvJV/textilosaurus-2017.12.06-0e93b8d-win64.exe) |  
 | 12-06-2017 07:01:46 UTC | [cc3dd73](https://github.com/martinrotter/textilosaurus/commit/cc3dd73) | [transfer.sh (7z)](https://transfer.sh/x64hw/textilosaurus-2017.12.06-cc3dd73-win64.7z) |  
 | 12-06-2017 07:02:07 UTC | [cc3dd73](https://github.com/martinrotter/textilosaurus/commit/cc3dd73) | [transfer.sh (exe)](https://transfer.sh/xoPkI/textilosaurus-2017.12.06-cc3dd73-win64.exe) |  
+| 12-06-2017 08:04:34 UTC | [f5b9c5d](https://github.com/martinrotter/textilosaurus/commit/f5b9c5d) | [transfer.sh (7z)](https://transfer.sh/12GxJt/textilosaurus-2017.12.06-f5b9c5d-win64.7z) |  
+| 12-06-2017 08:04:55 UTC | [f5b9c5d](https://github.com/martinrotter/textilosaurus/commit/f5b9c5d) | [transfer.sh (exe)](https://transfer.sh/q3T18/textilosaurus-2017.12.06-f5b9c5d-win64.exe) |  
