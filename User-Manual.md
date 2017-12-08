@@ -1,0 +1,1 @@
+This is complete Textilosaurus user manual.
