@@ -62,5 +62,11 @@ Input Encoding Detection
 ------------------------
 Textilosaurus can fairly reliably detect encoding of text file, but note that the detection can be unreliable if the source file is very short and is by nature unreliable for certain encoding subsets, for example `windows-125*`. If encoding detection fails, fallback encoding is used.
 
+Printing
+--------
+You can print files **including syntax highlighting**. Print preview is also available.
+
+![Print Preview](images/print.png "Print Preview")
+
 Miscellaneous<a name="misc"></a>
 ================================
