@@ -91,7 +91,9 @@ You can configure external tools in Textilosaurus Settings dialog.
 
 ![External Tools Settings](images/tools.png "External Tools Settings")
 
-As you see, you can enter full script for each external tool and interpreter which runs the script. **If you want to have your external tools definitions portable, then make sure that interpreter executable file is accessible (added to your `PATH` env. variable) on all your machines.** Textilosaurus automatically append `.exe` to interpreter executable file on Windows, so you do not have to write it manually.
+As you see, you can enter full script for each external tool and interpreter which runs the script. **If you want to have your external tools definitions portable, then make sure that interpreter executable file is accessible (added to your `PATH` env. variable) on all your machines.**
+
+Textilosaurus automatically appends `.exe` to interpreter executable file on Windows, so you do not have to write it manually.
 
 External tools can obtain their input from many sources, including current selection, current line and so on. Just explore the options by yourself.
 
