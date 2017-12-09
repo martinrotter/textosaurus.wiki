@@ -33,6 +33,15 @@ This sidebar can display textual output of Textilosaurus external tools. For exa
 
 ![Output Sidebar](images/output-tool.png "Output Sidebar")
 
+### "Filesystem" sidebar
+This sidebar allows you to browser your filesystem and open any file with double-click.
+
+![Filesystem Sidebar](images/fs-tool.png "Filesystem Sidebar")
+
+You can also mark any selected file as your "favorite file" and Filesystem sidebar will move it into "Favorites list" which is persistent and allows you to open some of your files fast.
+
+Note that **settings if Filesystem sidebar are completely portable** (as are all Textilosaurus settings) so that you can add some favorite file from Linux filesystem and then you the same settings on your Windows machine and add favorite files there too. Textilosaurus won't discard currently unavailable files from your favorites list.
+
 Text Editor Component<a name="editor"></a>
 ==========================================
 
