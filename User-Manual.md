@@ -44,6 +44,17 @@ Note that **settings if Filesystem sidebar are completely portable** (as are all
 
 Text Editor Component<a name="editor"></a>
 ==========================================
+This chapter will guide you through all text-editor-specific functionality.
+
+Input Encoding Support and Data Representation
+----------------------------------------------
+Textilosaurus supports dozens of input text encodings, including all `UTF-*` variants. Textilosaurus uses `UTF-8` as its default and fallback encoding.
+
+![Encodings](images/encodings.png "Encodings")
+
+Note that Textilosaurus is `UTF-8` text editor, so all data of opened text files is converted to `UTF-8` data representation (source file is of course left intact). This was not easy technical choice but rather a compromise because used text editor component offers rather limited set of available code pages, with `UTF-8` being the best choice among them.
+
+That said, Textilosaurus should be able to open rather big text files without any big issues.
 
 Miscellaneous<a name="misc"></a>
 ================================
