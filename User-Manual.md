@@ -21,8 +21,17 @@ UI of Textilosaurus can be customized to some extent. You can hide various UI el
 
 ![Simple Main Window](images/window-bare.png "Simple Main Window")
 
+Main window of Textilosaurus remembers its size/position forever. Also proportions of its inner widgets (for example dock sidebars) is preserved.
+
 Dockable Sidebars<a name="sidebars"></a>
 ----------------------------------------
+
+Textilosaurus offers dockable subcontrols (aka dock widgets or dock sidebars) with specific functionality. Dock sidebars can be docked to any side of main window or hidden. If dock sidebar is hidden on application startup, then its functionality is not loaded, it loads when sidebar becomes visible for the first time (lazy loading), which ensures fast Textilosaurus startups.
+
+### "Output" sidebar
+This sidebar can display textual output of Textilosaurus external tools. For example, when your run tool "Upload to pastebin", then the URL of your uploaded paste will be display in Output sidebar.
+
+![Output Sidebar](images/output-tool.png "Output Sidebar")
 
 Text Editor Component<a name="editor"></a>
 ==========================================
