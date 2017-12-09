@@ -19,7 +19,7 @@ UI Customizations<a name="uicustom"></a>
 ----------------------------------------
 UI of Textilosaurus can be customized to some extent. You can hide various UI element, see menu `View → UI Elements` for more specific information. Textilosaurus UI can be simplified this way, so that none of its extra UI elements are visible.
 
-![Simple Main Window](images/window-base.png "Simple Main Window")
+![Simple Main Window](images/window-bare.png "Simple Main Window")
 
 Dockable Sidebars<a name="sidebars"></a>
 ----------------------------------------
