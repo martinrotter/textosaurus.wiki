@@ -87,6 +87,11 @@ All external tools are accessible in `Tools` menu.
 
 ![External Tools Menu](images/tools-menu.png "External Tools Menu")
 
+You can configure external tools in Textilosaurus Settings dialog.
+
+![External Tools Settings](images/tools.png "External Tools Settings")
+
+
 ### Other Text Editor Component features
 
 Miscellaneous<a name="misc"></a>
