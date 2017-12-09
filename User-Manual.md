@@ -73,6 +73,19 @@ You can change line height or spacing with holding down `Ctrl` or `Shifht` keybo
 ![Line Spacing](images/spacing.png "Line Spacing")
 
 ### External Tools
+Textilosaurus supports concept of "external tools". Each external tools has several properties, including:
+* name - is visible in list of external tools,
+* keyboard shortcut - triggers external tool,
+* category - submenu under which external tool belongs,
+* command - script which performs some operation,
+* input - input for the script,
+* output - output of the script.
+
+So, when external tool is triggered (by clicking on menu item or by keyboard shortcut), its input is determined and passed to external tool script (as standard input - `stdin`), then external tool's script runs in separate thread. If script is successful (result code equals to 0), then its standard output is gathered and returned as external tool's output. If script fails, then its output is considered to contain error message and this message is printed in "Output" sidebar.
+
+All external tools are accessible in `Tools` menu.
+
+![External Tools Menu](images/tools-menu.png "External Tools Menu")
 
 ### Other Text Editor Component features
 
