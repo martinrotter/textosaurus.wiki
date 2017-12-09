@@ -48,13 +48,19 @@ This chapter will guide you through all text-editor-specific functionality.
 
 Input Encoding Support and Data Representation
 ----------------------------------------------
-Textilosaurus supports dozens of input text encodings, including all `UTF-*` variants. Textilosaurus uses `UTF-8` as its default and fallback encoding.
+Textilosaurus supports dozens of input text encodings, including all `UTF-*` variants. Textilosaurus uses `UTF-8` as its **default and fallback encoding**.
 
 ![Encodings](images/encodings.png "Encodings")
 
 Note that Textilosaurus is `UTF-8` text editor, so all data of opened text files is converted to `UTF-8` data representation (source file is of course left intact). This was not easy technical choice but rather a compromise because used text editor component offers rather limited set of available code pages, with `UTF-8` being the best choice among them.
 
 That said, Textilosaurus should be able to open rather big text files without any big issues.
+
+You can convert among active encodings without hassle, you can for example open `UTF-16` file in Textilosaurus and then save it as `windows-1250` file without problems.
+
+Input Encoding Detection
+------------------------
+Textilosaurus can fairly reliably detect encoding of text file, but note that the detection can be unreliable if the source file is very short and is by nature unreliable for certain encoding subsets, for example `windows-125*`. If encoding detection fails, fallback encoding is used.
 
 Miscellaneous<a name="misc"></a>
 ================================
