@@ -46,8 +46,7 @@ Text Editor Component<a name="editor"></a>
 ==========================================
 This chapter will guide you through all text-editor-specific functionality.
 
-Input Encoding Support and Data Representation
-----------------------------------------------
+### Input Encoding Support and Data Representation
 Textilosaurus supports dozens of input text encodings, including all `UTF-*` variants. Textilosaurus uses `UTF-8` as its **default and fallback encoding**.
 
 ![Encodings](images/encodings.png "Encodings")
@@ -58,27 +57,34 @@ That said, Textilosaurus should be able to open rather big text files without an
 
 You can convert among active encodings without hassle, you can for example open `UTF-16` file in Textilosaurus and then save it as `windows-1250` file without problems.
 
-Input Encoding Detection
-------------------------
+### Input Encoding Detection
 Textilosaurus can fairly reliably detect encoding of text file, but note that the detection can be unreliable if the source file is very short and is by nature unreliable for certain encoding subsets, for example `windows-125*`. If encoding detection fails, fallback encoding is used.
 
-Printing
---------
+### Printing
 You can print files **including syntax highlighting**. Print preview is also available.
 
 ![Print Preview](images/print.png "Print Preview")
 
-URL Highligting
----------------
+### URL Highligting
 Textilosaurus recognize valid URLs when you hover your mouse pointer over them. When you hover URLs, then your mouse pointer changes to "hand" and URL is highlighted. You can navigate to given URL with `Ctrl+Left Mouse Button Click`.
 
 ![URL](images/url.png "URL")
 
-Line Height/Spacing
--------------------
+### Line Height/Spacing
 You can change line height or spacing with holding down `Ctrl` or `Shifht` keyboard button and rolling your mouse wheel. See below screenshot for Textilosaurus with negative line spacing.
 
 ![Line Spacing](images/spacing.png "Line Spacing")
 
+### External Tools
+
+### Other Text Editor Component features
+
 Miscellaneous<a name="misc"></a>
 ================================
+
+### Portability of user data
+Textilosaurus stores its settings and other user data in:
+* `/home/<user>/.config/Textilosaurus` on GNU/Linux,
+* `<Textilosaurus-root-folder>/data` on Windows.
+
+One of the main goals of Textilosaurus is to make all these **user data fully PORTABLE**. This means that you can upload synchronise your user data (for example via Dropbox or Google Drive) and use it from any Linux/Windows machine without problems. Everything should work, including your external tools definitions (**when correctly configured**).
