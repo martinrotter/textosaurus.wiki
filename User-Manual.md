@@ -68,5 +68,12 @@ You can print files **including syntax highlighting**. Print preview is also ava
 
 ![Print Preview](images/print.png "Print Preview")
 
+URL highligting
+---------------
+Textilosaurus recognize valid URLs when you hover your mouse pointer over them. When you hover URLs, then your mouse pointer changes to "hand" and URL is highlighted. You can navigate to given URL with `Ctrl+Left Mouse Button Click`.
+
+![URL](images/url.png "URL")
+
+
 Miscellaneous<a name="misc"></a>
 ================================
