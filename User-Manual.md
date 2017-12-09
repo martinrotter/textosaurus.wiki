@@ -68,12 +68,17 @@ You can print files **including syntax highlighting**. Print preview is also ava
 
 ![Print Preview](images/print.png "Print Preview")
 
-URL highligting
+URL Highligting
 ---------------
 Textilosaurus recognize valid URLs when you hover your mouse pointer over them. When you hover URLs, then your mouse pointer changes to "hand" and URL is highlighted. You can navigate to given URL with `Ctrl+Left Mouse Button Click`.
 
 ![URL](images/url.png "URL")
 
+Line Height/Spacing
+-------------------
+You can change line height or spacing with holding down `Ctrl` or `Shifht` keyboard button and rolling your mouse wheel. See below screenshot for Textilosaurus with negative line spacing.
+
+![Line Spacing](images/spacing.png "Line Spacing")
 
 Miscellaneous<a name="misc"></a>
 ================================
