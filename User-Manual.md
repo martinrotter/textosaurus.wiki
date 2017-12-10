@@ -63,7 +63,7 @@ You can print files **including syntax highlighting**. Print preview is also ava
 ![Print Preview](images/print.png "Print Preview")
 
 ### URL Highligting
-Textilosaurus recognize valid URLs when you hover your mouse pointer over them. When you hover URLs, then your mouse pointer changes to "hand" and URL is highlighted. You can navigate to given URL with `Ctrl+Left Mouse Button Click`.
+Textilosaurus recognizes valid URLs when you hover your mouse pointer over them. When you hover URLs, then your mouse pointer changes to "hand" and URL is highlighted. You can navigate to given URL with `Ctrl+Left Mouse Button Click`.
 
 ![URL](images/url.png "URL")
 
@@ -73,7 +73,7 @@ You can change line height or spacing with holding down `Ctrl` or `Shifht` keybo
 ![Line Spacing](images/spacing.png "Line Spacing")
 
 ### External Tools
-Textilosaurus supports concept of "external tools". Each external tools has several properties, including:
+Textilosaurus supports concept of "external tools". Each external tool has several properties, including:
 * name - is visible in list of external tools,
 * keyboard shortcut - triggers external tool,
 * category - submenu under which external tool belongs,
@@ -107,4 +107,4 @@ Textilosaurus stores its settings and other user data in:
 * `/home/<user>/.config/Textilosaurus` on GNU/Linux,
 * `<Textilosaurus-root-folder>/data` on Windows.
 
-One of the main goals of Textilosaurus is to make all these **user data fully PORTABLE**. This means that you can upload synchronise your user data (for example via Dropbox or Google Drive) and use it from any Linux/Windows machine without problems. Everything should work, including your external tools definitions (**when correctly configured**).
+One of the main goals of Textilosaurus is to make all these **user data fully PORTABLE**. This means that you can synchronise your user data (for example via Dropbox or Google Drive) and use it from any Linux/Windows machine without problems. Everything should work, including your external tools definitions (**when correctly configured**).
