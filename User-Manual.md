@@ -81,7 +81,7 @@ Textilosaurus supports concept of "external tools". Each external tool has sever
 * input - input for the script,
 * output - output of the script.
 
-So, when external tool is triggered (by clicking on menu item or by keyboard shortcut), its input is determined and passed to external tool script (as standard input - `stdin`), then external tool's script runs in separate thread. If script is successful (result code equals to 0), then its standard output is gathered and returned as external tool's output. If script fails, then its output is considered to contain error message and this message is printed in "Output" sidebar.
+So, when external tool is triggered (by clicking on menu item or by keyboard shortcut), its input is determined and passed to external tool script (as standard input - `stdin`), then external tool's script runs via asynchronous process API.
 
 All external tools are accessible in `Tools` menu.
 
