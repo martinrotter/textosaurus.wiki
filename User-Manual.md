@@ -97,6 +97,8 @@ Textilosaurus automatically appends `.exe` to interpreter executable file on Win
 
 External tools can obtain their input from many sources, including current selection, current line and so on. Just explore the options by yourself.
 
+External tools automatically dump their **error* output to "Output" sidebar. Note that **standard** output of external tools is fetched asynchronously, which is expecially good for long-running compilation scripts, in which case "Output" sidebar can show compilation progress.
+
 ### Other Text Editor Component features
 
 Miscellaneous<a name="misc"></a>
