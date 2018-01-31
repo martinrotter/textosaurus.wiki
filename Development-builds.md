@@ -5,4 +5,4 @@ Note that download links expire after 14 days.
 |:-------------:|:-------------:|:-----:|:-----:|  
 | Windows | 01-31-2018 12:57:31 | [ffa5321](https://github.com/martinrotter/textilosaurus/commit/ffa5321) | [transfer.sh (exe)](https://transfer.sh/ECgYe/textilosaurus-2018.01.26-ffa5321-win64.exe) |  
 | Windows | 01-31-2018 12:57:31 | [ffa5321](https://github.com/martinrotter/textilosaurus/commit/ffa5321) | [transfer.sh (7z)](https://transfer.sh/Cxcbv/textilosaurus-2018.01.26-ffa5321-win64.7z) |  
-| Linux | 01-31-2018 12:55:48 | [ffa5321](https://github.com/martinrotter/textilosaurus/commit/ffa5321) | [transfer.sh](https://transfer.sh/b4kKI/textilosaurus--ffa5321-linux64.AppImage) |  
+| Linux | 01-31-2018 13:00:46 | [2ef6527](https://github.com/martinrotter/textilosaurus/commit/2ef6527) | [transfer.sh](https://transfer.sh/urQZn/textilosaurus--2ef6527-linux64.AppImage) |  
