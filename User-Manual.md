@@ -41,6 +41,9 @@ You can also mark any selected item as your "favorite file/folder" and Filesyste
 
 Note that **settings of Filesystem sidebar are completely portable** (as are all Textilosaurus settings) so that you can add some favorite file from Linux filesystem and then you the same settings on your Windows machine and add favorite files there too. Textilosaurus won't discard currently unavailable files from your favorites list.
 
+#### "Markdown Preview" sidebar
+This sidebar allows you display simplified HTML preview of your Markdown sources.
+
 Text Editor Component<a name="editor"></a>
 ==========================================
 This chapter will guide you through all text-editor-specific functionality.
@@ -65,7 +68,7 @@ You can print files **including syntax highlighting**. Print preview is also ava
 ![Print Preview](images/print.png "Print Preview")
 
 ### URL Highligting
-Textilosaurus recognizes valid URLs when you hover your mouse pointer over them. When you hover URLs, then your mouse pointer changes to "hand" and URL is highlighted. You can navigate to given URL with `Ctrl+Left Mouse Button Click`.
+Textilosaurus recognizes valid URLs. When you hover URLs, your mouse pointer changes to "hand" and URL can be clicked. You can navigate to given URL with `Ctrl+Left Mouse Button Click`. Note that URL highlighting algorithm is quite optimized and works for big files too.
 
 ![URL](images/url.png "URL")
 
