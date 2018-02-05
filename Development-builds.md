@@ -5,4 +5,4 @@ Note that download links expire after 14 days.
 |:-------------:|:-------------:|:-----:|:-----:|  
 | Windows | 02-05-2018 06:27:35 | [c0bcf35](https://github.com/martinrotter/textilosaurus/commit/c0bcf35) | [transfer.sh (exe)]() |  
 | Windows | 02-05-2018 06:27:35 | [c0bcf35](https://github.com/martinrotter/textilosaurus/commit/c0bcf35) | [transfer.sh (7z)](https://transfer.sh/sjCRR/textilosaurus-2018.01.31-c0bcf35-win64.7z) |  
-| Linux | 02-05-2018 06:25:55 | [c0bcf35](https://github.com/martinrotter/textilosaurus/commit/c0bcf35) | [transfer.sh](https://transfer.sh/AzOhf/textilosaurus--c0bcf35-linux64.AppImage) |  
+| Linux | 02-05-2018 06:38:48 | [bbaf90a](https://github.com/martinrotter/textilosaurus/commit/bbaf90a) | [transfer.sh](https://transfer.sh/zwqzf/textilosaurus--bbaf90a-linux64.AppImage) |  
