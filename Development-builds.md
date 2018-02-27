@@ -3,6 +3,6 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link |  
 |:-------------:|:-------------:|:-----:|:-----:|  
-| Windows | 02-24-2018 14:42:21 | [2f8c482](https://github.com/martinrotter/textilosaurus/commit/2f8c482) | [transfer.sh (exe)](https://transfer.sh/pXvBy/textilosaurus-2018.02.24-2f8c482-win64.exe) |  
-| Windows | 02-24-2018 14:42:21 | [2f8c482](https://github.com/martinrotter/textilosaurus/commit/2f8c482) | [transfer.sh (7z)](https://transfer.sh/s374l/textilosaurus-2018.02.24-2f8c482-win64.7z) |  
-| Linux | 02-26-2018 07:57:10 | [810ac8c](https://github.com/martinrotter/textilosaurus/commit/810ac8c) | [transfer.sh](https://transfer.sh/SAcXf/textilosaurus--810ac8c-linux64.AppImage) |  
+| Windows | 02-27-2018 05:59:39 | [cdfd2f1](https://github.com/martinrotter/textilosaurus/commit/cdfd2f1) | [transfer.sh (exe)](https://transfer.sh/14G6CM/textilosaurus-2018.02.24-cdfd2f1-win64.exe) |  
+| Windows | 02-27-2018 05:59:39 | [cdfd2f1](https://github.com/martinrotter/textilosaurus/commit/cdfd2f1) | [transfer.sh (7z)](https://transfer.sh/TFlXg/textilosaurus-2018.02.24-cdfd2f1-win64.7z) |  
+| Linux | 02-27-2018 05:59:32 | [cdfd2f1](https://github.com/martinrotter/textilosaurus/commit/cdfd2f1) | [transfer.sh](https://transfer.sh/1LluX/textilosaurus--cdfd2f1-linux64.AppImage) |  
