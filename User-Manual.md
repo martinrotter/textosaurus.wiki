@@ -23,7 +23,6 @@ Main window of Textilosaurus remembers its size/position forever. Also proportio
 #### Fullscreen mode
 Textilosaurus supports advanced fullscreen mode. You can enter it with `F11` keyboard shortcut. When you enter fullscreen mode, then status bar and tool bar are both automatically hidden.
 
-
 ### Dockable Sidebars
 Textilosaurus offers dockable subcontrols (aka dock widgets or dock sidebars) with specific functionality. Dock sidebars can be docked to any side of main window or hidden. If dock sidebar is hidden on application startup, then its functionality is not loaded, it loads when sidebar becomes visible for the first time (lazy loading), which ensures fast Textilosaurus startups if sidebars are not enabled.
 
@@ -62,15 +61,25 @@ You can convert among active encodings without hassle, you can for example open 
 ### Input Encoding Detection
 Textilosaurus can fairly reliably detect encoding of text file, but note that the detection can be unreliable if the source file is very short and is by nature unreliable for certain encoding subsets, for example `windows-125*`. If encoding detection fails, fallback encoding is used.
 
+### Color schemes
+Textilosaurus supports basic syntax highlighting and customizable color schemes. Custom color schemes syntax-independent and persistent. User can tweak:
+* foreground/background color,
+* italic/bold/underline font.
+
 ### Printing
 You can print files **including syntax highlighting**. Print preview is also available.
 
 ![Print Preview](images/print.png "Print Preview")
 
 ### URL Highligting
-Textilosaurus recognizes valid URLs. When you hover URLs, your mouse pointer changes to "hand" and URL can be clicked. You can navigate to given URL with `Ctrl+Left Mouse Button Click`. Note that URL highlighting algorithm is quite optimized and works for big files too.
+Textilosaurus recognizes valid URLs. You can navigate to given URL with `Ctrl+Left Mouse Button Click`. Note that URL highlighting algorithm is quite optimized and works for big files too.
 
 ![URL](images/url.png "URL")
+
+### Occurrences Highlighting
+Then you select some text range, then all matching occurrences of the text range are highlighted.
+
+![URL](images/occ.png "Occurrences")
 
 ### Line Height/Spacing
 You can change line height or spacing with holding down `Ctrl` or `Shifht` keyboard button and rolling your mouse wheel. See below screenshot for Textilosaurus with negative line spacing.
