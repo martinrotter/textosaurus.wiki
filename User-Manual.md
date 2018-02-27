@@ -62,7 +62,7 @@ You can convert among active encodings without hassle, you can for example open 
 Textilosaurus can fairly reliably detect encoding of text file, but note that the detection can be unreliable if the source file is very short and is by nature unreliable for certain encoding subsets, for example `windows-125*`. If encoding detection fails, fallback encoding is used.
 
 ### Color schemes
-Textilosaurus supports basic syntax highlighting and customizable color schemes. Custom color schemes syntax-independent and persistent. User can tweak:
+Textilosaurus supports basic syntax highlighting and customizable color schemes. Custom color schemes are syntax-independent and persistent. User can tweak:
 * foreground/background color,
 * italic/bold/underline font.
 
