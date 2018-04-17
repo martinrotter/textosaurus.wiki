@@ -5,4 +5,4 @@ Note that download links expire after 14 days.
 |:-------------:|:-------------:|:-----:|:-----:|  
 | Windows | 04-17-2018 07:28:40 | [1d18768](https://github.com/martinrotter/textosaurus/commit/1d18768) | [transfer.sh (exe)](https://transfer.sh/GHFMh/textosaurus-0.9.1-1d18768-win64.exe) |  
 | Windows | 04-17-2018 07:28:40 | [1d18768](https://github.com/martinrotter/textosaurus/commit/1d18768) | [transfer.sh (7z)](https://transfer.sh/XXBTS/textosaurus-0.9.1-1d18768-win64.7z) |  
-| Linux | 04-17-2018 06:55:28 | [b063f26](https://github.com/martinrotter/textosaurus/commit/b063f26) | [transfer.sh](https://transfer.sh/P6Vy7/textosaurus--b063f26-linux64.AppImage) |  
+| Linux | 04-17-2018 07:29:47 | [1d18768](https://github.com/martinrotter/textosaurus/commit/1d18768) | [transfer.sh](https://transfer.sh/fEhLg/textosaurus-master-1d18768-linux64.AppImage) |  
