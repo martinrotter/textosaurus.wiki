@@ -3,6 +3,6 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link |  
 |:-------------:|:-------------:|:-----:|:-----:|  
-| Windows | 04-18-2018 10:04:50 | [c9f079b](https://github.com/martinrotter/textosaurus/commit/c9f079b) | [transfer.sh (exe)]() |  
-| Windows | 04-18-2018 10:04:50 | [c9f079b](https://github.com/martinrotter/textosaurus/commit/c9f079b) | [transfer.sh (7z)]() |  
+| Windows | 04-18-2018 10:34:38 | [744fa38](https://github.com/martinrotter/textosaurus/commit/744fa38) | [transfer.sh (exe)]() |  
+| Windows | 04-18-2018 10:34:38 | [744fa38](https://github.com/martinrotter/textosaurus/commit/744fa38) | [transfer.sh (7z)]() |  
 | Linux | 04-18-2018 09:15:49 | [c50d89a](https://github.com/martinrotter/textosaurus/commit/c50d89a) | [transfer.sh](https://transfer.sh/96gjZ/textosaurus-master-c50d89a-linux64.AppImage) |  
