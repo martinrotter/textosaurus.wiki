@@ -5,5 +5,5 @@ Note that download links expire after 14 days.
 |:-------------:|:-------------:|:-----:|:-----:|  
 | Windows | 05-11-2018 13:06:44 | [f90dae6](https://github.com/martinrotter/textosaurus/commit/f90dae6) | [transfer.sh (exe)]() |  
 | Windows | 05-11-2018 13:06:44 | [f90dae6](https://github.com/martinrotter/textosaurus/commit/f90dae6) | [transfer.sh (7z)]() |  
-| Linux | 05-11-2018 13:00:38 | [f90dae6](https://github.com/martinrotter/textosaurus/commit/f90dae6) | [transfer.sh](https://transfer.sh/10eBYS/textosaurus-master-f90dae6-linux64.AppImage) |  
+| Linux | 05-11-2018 13:08:54 | [6f33083](https://github.com/martinrotter/textosaurus/commit/6f33083) | [transfer.sh](https://transfer.sh/ITaZS/textosaurus-master-6f33083-linux64.AppImage) |  
 | Mac OS X | 05-11-2018 12:57:19 | [f90dae6](https://github.com/martinrotter/textosaurus/commit/f90dae6) | [transfer.sh](https://transfer.sh/EQo4K/textosaurus-master-f90dae6-mac64.dmg) |  
