@@ -6,4 +6,4 @@ Note that download links expire after 14 days.
 | Windows | 05-14-2018 06:23:28 | [dd60003](https://github.com/martinrotter/textosaurus/commit/dd60003) | [transfer.sh (exe)](https://transfer.sh/PQroy/textosaurus-0.9.5-dd60003-win64.exe) |  
 | Windows | 05-14-2018 06:23:28 | [dd60003](https://github.com/martinrotter/textosaurus/commit/dd60003) | [transfer.sh (7z)](https://transfer.sh/SQ7Ei/textosaurus-0.9.5-dd60003-win64.7z) |  
 | Linux | 05-14-2018 06:11:14 | [d8cac6f](https://github.com/martinrotter/textosaurus/commit/d8cac6f) | [transfer.sh](https://transfer.sh/xLwjn/textosaurus-separate-lib-app-d8cac6f-linux64.AppImage) |  
-| Mac OS X | 05-11-2018 13:24:44 | [0f40d98](https://github.com/martinrotter/textosaurus/commit/0f40d98) | [transfer.sh](https://transfer.sh/jiAXI/textosaurus-master-0f40d98-mac64.dmg) |  
+| Mac OS X | 05-14-2018 06:25:25 | [dd60003](https://github.com/martinrotter/textosaurus/commit/dd60003) | [transfer.sh](https://transfer.sh/13SlYX/textosaurus-separate-lib-app-dd60003-mac64.7z) |  
