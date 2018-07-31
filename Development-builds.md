@@ -3,7 +3,7 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link |  
 |:-------------:|:-------------:|:-----:|:-----:|  
-| Windows | 07-28-2018 18:00:36 | [7ee8ad0](https://github.com/martinrotter/textosaurus/commit/7ee8ad0) | [transfer.sh (exe)](https://transfer.sh/wpOiI/textosaurus-0.9.8-7ee8ad0-win64.exe) |  
-| Windows | 07-28-2018 18:00:36 | [7ee8ad0](https://github.com/martinrotter/textosaurus/commit/7ee8ad0) | [transfer.sh (7z)](https://transfer.sh/1miyc/textosaurus-0.9.8-7ee8ad0-win64.7z) |  
+| Windows | 07-31-2018 08:50:48 | [d6741da](https://github.com/martinrotter/textosaurus/commit/d6741da) | [transfer.sh (exe)](https://transfer.sh/15a49A/textosaurus-0.9.8-d6741da-win64.exe) |  
+| Windows | 07-31-2018 08:50:48 | [d6741da](https://github.com/martinrotter/textosaurus/commit/d6741da) | [transfer.sh (7z)](https://transfer.sh/48ByQ/textosaurus-0.9.8-d6741da-win64.7z) |  
 | Linux | 07-28-2018 18:04:03 | [7ee8ad0](https://github.com/martinrotter/textosaurus/commit/7ee8ad0) | [transfer.sh](https://transfer.sh/MCFer/textosaurus-master-7ee8ad0-linux64.AppImage) |  
 | Mac OS X | 07-28-2018 18:03:33 | [7ee8ad0](https://github.com/martinrotter/textosaurus/commit/7ee8ad0) | [transfer.sh](https://transfer.sh/SngZp/textosaurus-master-7ee8ad0-mac64.7z) |  
