@@ -1,7 +1,9 @@
 This is the user manual for Textilosaurus. You can find here complete overview of its features.
 * [UI](#ui)
 * [Text Editor Component](#editor)
+* [Editor shortcuts](#shortcuts)
 * [Miscellaneous](#misc)
+
 ***
 UI<a name="ui"></a>
 ===================
@@ -114,6 +116,20 @@ External tools can obtain their input from many sources, including current selec
 External tools automatically dump their **error* output to "Output" sidebar. Note that **standard** output of external tools is fetched asynchronously, which is expecially good for long-running compilation scripts, in which case "Output" sidebar can show compilation progress.
 
 ### Other Text Editor Component features
+
+Editor shortcuts<a name="shortcuts"></a>
+=========================================
+Many shortcuts can be found in Tools -> Settings -> Keyboard settings.
+
+Here are a few additional ones:
+
+| Description | Shortcut |
+| --- | --- |
+| Double the current line or selection| Ctrl + d |
+| Delete the current line | Ctrl + l |
+| Jump to the start of the text | Ctrl + [ |
+| Jump to the end of the test | Ctrl + ] |
+
 
 Miscellaneous<a name="misc"></a>
 ================================
