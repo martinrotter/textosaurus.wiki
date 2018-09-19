@@ -1,4 +1,4 @@
-This is the user manual for Textilosaurus. You can find here complete overview of its features.
+This is the user manual for Textilosaurus. You can find here overview of some of its features.
 * [UI](#ui)
 * [Text Editor Component](#editor)
 * [Editor shortcuts](#shortcuts)
