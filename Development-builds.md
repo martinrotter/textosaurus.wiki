@@ -6,4 +6,4 @@ Note that download links expire after 14 days.
 | Windows | 10-03-2018 18:42:15 | [3aa465e](https://github.com/martinrotter/textosaurus/commit/3aa465e) | [transfer.sh (exe)](https://transfer.sh/PLZE8/textosaurus-0.9.9-3aa465e-win64.exe) |  
 | Windows | 10-03-2018 18:42:15 | [3aa465e](https://github.com/martinrotter/textosaurus/commit/3aa465e) | [transfer.sh (7z)](https://transfer.sh/qTcJi/textosaurus-0.9.9-3aa465e-win64.7z) |  
 | Linux | 10-03-2018 18:44:28 | [3aa465e](https://github.com/martinrotter/textosaurus/commit/3aa465e) | [transfer.sh](https://transfer.sh/11VH8T/textosaurus-crypting-files-3aa465e-linux64.AppImage) |  
-| Mac OS X | 10-03-2018 18:44:38 | [3aa465e](https://github.com/martinrotter/textosaurus/commit/3aa465e) | [transfer.sh](https://transfer.sh/8N5KX/textosaurus-crypting-files-3aa465e-mac64.7z) |  
+| Mac OS X | 10-03-2018 19:23:39 | [55527e1](https://github.com/martinrotter/textosaurus/commit/55527e1) | [transfer.sh](https://transfer.sh/HzNID/textosaurus-crypting-files-55527e1-mac64.7z) |  
