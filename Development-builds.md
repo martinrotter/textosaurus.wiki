@@ -3,7 +3,7 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link |  
 |:-------------:|:-------------:|:-----:|:-----:|  
-| Windows | 10-09-2018 05:10:40 | [11260e8](https://github.com/martinrotter/textosaurus/commit/11260e8) | [transfer.sh (exe)](https://transfer.sh/2quho/textosaurus-0.9.9-11260e8-win64.exe) |  
-| Windows | 10-09-2018 05:10:40 | [11260e8](https://github.com/martinrotter/textosaurus/commit/11260e8) | [transfer.sh (7z)](https://transfer.sh/9T968/textosaurus-0.9.9-11260e8-win64.7z) |  
+| Windows | 10-09-2018 05:25:36 | [47160d8](https://github.com/martinrotter/textosaurus/commit/47160d8) | [transfer.sh (exe)](https://transfer.sh/H3wuW/textosaurus-0.9.9-47160d8-win64.exe) |  
+| Windows | 10-09-2018 05:25:36 | [47160d8](https://github.com/martinrotter/textosaurus/commit/47160d8) | [transfer.sh (7z)](https://transfer.sh/13hZ9Z/textosaurus-0.9.9-47160d8-win64.7z) |  
 | Linux | 10-09-2018 05:14:21 | [11260e8](https://github.com/martinrotter/textosaurus/commit/11260e8) | [transfer.sh](https://transfer.sh/PC3J0/textosaurus-master-11260e8-linux64.AppImage) |  
 | Mac OS X | 10-09-2018 05:14:32 | [11260e8](https://github.com/martinrotter/textosaurus/commit/11260e8) | [transfer.sh](https://transfer.sh/xp79y/textosaurus-master-11260e8-mac64.7z) |  
