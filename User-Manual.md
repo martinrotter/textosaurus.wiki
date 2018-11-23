@@ -115,7 +115,13 @@ External tools can obtain their input from many sources, including current selec
 
 External tools automatically dump their **error* output to "Output" sidebar. Note that **standard** output of external tools is fetched asynchronously, which is expecially good for long-running compilation scripts, in which case "Output" sidebar can show compilation progress.
 
-### Other Text Editor Component features
+File encryption<a name="encryption"></a>
+=========================================
+Textosaurus is able to encrypt contents of your files. See dialog `File -> File Encryption`, where you can enable or disable encryption for given file.
+
+Textosaurus uses `openssl` binary to encrypt/decrypt files. On Linux, OpenSSL must be installed and on Windows, `openssl.exe` binary is distributed along with Textosaurus.
+
+Textosaurus encrypts files in a fully transparent way and completely relies on OpenSSL, it does not add any extra information to file format etc. That means that if you encrypt your file in Textosaurus, then you can easily decrypt it with `openssl` CLI tool and vice versa!
 
 Editor shortcuts<a name="shortcuts"></a>
 =========================================
