@@ -2,6 +2,7 @@ This is the user manual for Textilosaurus. You can find here overview of some of
 * [UI](#ui)
 * [Text Editor Component](#editor)
 * [Editor shortcuts](#shortcuts)
+* [File encryption](#encryption)
 * [Miscellaneous](#misc)
 
 ***
