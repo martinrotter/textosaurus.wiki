@@ -6,4 +6,4 @@ Note that download links expire after 14 days.
 | Windows | 11-23-2018 13:28:06 | [3ce6131](https://github.com/martinrotter/textosaurus/commit/3ce6131) | [transfer.sh (exe)](https://transfer.sh/68iAY/textosaurus-0.9.10-3ce6131-win64.exe) |  
 | Windows | 11-23-2018 13:28:06 | [3ce6131](https://github.com/martinrotter/textosaurus/commit/3ce6131) | [transfer.sh (7z)](https://transfer.sh/QzXxJ/textosaurus-0.9.10-3ce6131-win64.7z) |  
 | Linux | 11-23-2018 13:33:07 | [3ce6131](https://github.com/martinrotter/textosaurus/commit/3ce6131) | [transfer.sh](https://transfer.sh/ZwBML/textosaurus-master-3ce6131-linux64.AppImage) |  
-| Mac OS X | 11-23-2018 07:20:45 | [03b4621](https://github.com/martinrotter/textosaurus/commit/03b4621) | [transfer.sh](https://transfer.sh/7P7Df/textosaurus-master-03b4621-mac64.7z) |  
+| Mac OS X | 11-23-2018 13:35:18 | [3ce6131](https://github.com/martinrotter/textosaurus/commit/3ce6131) | [transfer.sh](https://transfer.sh/NFGei/textosaurus-master-3ce6131-mac64.7z) |  
