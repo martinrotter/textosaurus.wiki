@@ -1,4 +1,4 @@
-Textilosaurus is based on Qt and Scintilla, you can find some interesting tips in Scintilla [documentation](http://www.scintilla.org/ScintillaDoc.html). Note that the documentation is rather technical is primarily good for potential Textilosaurus contributors.
+Textilosaurus is based on Qt and Scintilla, you can find some interesting tips in Scintilla [documentation](http://www.scintilla.org/ScintillaDoc.html). Note that the documentation is rather technical and is primarily good for potential Textilosaurus contributors.
 
 ![Main Window](images/window.png "Main Window")
 
@@ -108,6 +108,8 @@ Textosaurus is able to encrypt contents of your files. See dialog `File -> File 
 Textosaurus uses `openssl` binary to encrypt/decrypt files. On Linux, OpenSSL must be installed and on Windows, `openssl.exe` binary is distributed along with Textosaurus.
 
 Textosaurus encrypts files in a fully transparent way and completely relies on OpenSSL, it does not add any extra information to file format etc. That means that if you encrypt your file in Textosaurus, then you can easily decrypt it with `openssl` CLI tool and vice versa!
+
+Textosaurus supports many cipher algorithms and you can switch among them in `Settings -> Encryption` dialog.
 
 #### Editor shortcuts<a name="shortcuts"></a>
 Many shortcuts can be found in Tools -> Settings -> Keyboard settings.
