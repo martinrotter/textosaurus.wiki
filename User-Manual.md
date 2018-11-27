@@ -109,7 +109,7 @@ Textosaurus uses `openssl` binary to encrypt/decrypt files. On Linux, OpenSSL mu
 
 Textosaurus encrypts files in a fully transparent way and completely relies on OpenSSL, it does not add any extra information to file format etc. That means that if you encrypt your file in Textosaurus, then you can easily decrypt it with `openssl` CLI tool and vice versa!
 
-Textosaurus supports many cipher algorithms and you can switch among them in `Settings -> Encryption` dialog.
+Textosaurus supports many cipher algorithms and you can switch among them in `Settings → Encryption` dialog.
 
 #### Editor shortcuts<a name="shortcuts"></a>
 Many shortcuts can be found in Tools -> Settings -> Keyboard settings.
