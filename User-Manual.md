@@ -1,13 +1,3 @@
-This is the user manual for Textilosaurus. You can find here overview of some of its features.
-* [UI](#ui)
-* [Text Editor Component](#editor)
-* [Editor shortcuts](#shortcuts)
-* [File encryption](#encryption)
-* [Miscellaneous](#misc)
-
-***
-UI<a name="ui"></a>
-===================
 Textilosaurus is based on Qt and Scintilla, you can find some interesting tips in Scintilla [documentation](http://www.scintilla.org/ScintillaDoc.html). Note that the documentation is rather technical is primarily good for potential Textilosaurus contributors.
 
 ![Main Window](images/window.png "Main Window")
@@ -45,10 +35,6 @@ Note that **settings of Filesystem sidebar are completely portable** (as are all
 
 #### "Markdown Preview" sidebar
 This sidebar allows you display simplified HTML preview of your Markdown sources.
-
-Text Editor Component<a name="editor"></a>
-==========================================
-This chapter will guide you through all text-editor-specific functionality.
 
 ### Input Encoding Support and Data Representation
 Textilosaurus supports dozens of input text encodings, including all `UTF-*` variants. Textilosaurus uses `UTF-8` as its **default and fallback encoding**.
@@ -116,16 +102,14 @@ External tools can obtain their input from many sources, including current selec
 
 External tools automatically dump their **error* output to "Output" sidebar. Note that **standard** output of external tools is fetched asynchronously, which is expecially good for long-running compilation scripts, in which case "Output" sidebar can show compilation progress.
 
-File encryption<a name="encryption"></a>
-=========================================
+### File encryption<a name="encryption"></a>
 Textosaurus is able to encrypt contents of your files. See dialog `File -> File Encryption`, where you can enable or disable encryption for given file.
 
 Textosaurus uses `openssl` binary to encrypt/decrypt files. On Linux, OpenSSL must be installed and on Windows, `openssl.exe` binary is distributed along with Textosaurus.
 
 Textosaurus encrypts files in a fully transparent way and completely relies on OpenSSL, it does not add any extra information to file format etc. That means that if you encrypt your file in Textosaurus, then you can easily decrypt it with `openssl` CLI tool and vice versa!
 
-Editor shortcuts<a name="shortcuts"></a>
-=========================================
+#### Editor shortcuts<a name="shortcuts"></a>
 Many shortcuts can be found in Tools -> Settings -> Keyboard settings.
 
 Here are a few additional ones:
@@ -136,10 +120,6 @@ Here are a few additional ones:
 | Delete the current line | Ctrl + l |
 | Jump to the start of the text | Ctrl + [ |
 | Jump to the end of the test | Ctrl + ] |
-
-
-Miscellaneous<a name="misc"></a>
-================================
 
 ### Portability of user data
 Textilosaurus stores its settings and other user data in:
