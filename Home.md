@@ -1,1 +1,1 @@
-Welcome to the textilosaurus wiki!
+Welcome to the Textosaurus wiki!
