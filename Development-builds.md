@@ -3,7 +3,7 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link |  
 |:-------------:|:-------------:|:-----:|:-----:|  
-| Windows | 01-08-2020 13:28:33 | [5faf29d](https://github.com/martinrotter/textosaurus/commit/5faf29d) | [transfer.sh (exe)]() |  
-| Windows | 01-08-2020 13:28:33 | [5faf29d](https://github.com/martinrotter/textosaurus/commit/5faf29d) | [transfer.sh (7z)](Could not save metadata) |  
+| Windows | 02-04-2020 07:43:40 | [6d334ce](https://github.com/martinrotter/textosaurus/commit/6d334ce) | [transfer.sh (exe)](https://transfer.sh/sRydB/textosaurus-0.9.13-6d334ce-win64.exe) |  
+| Windows | 02-04-2020 07:43:40 | [6d334ce](https://github.com/martinrotter/textosaurus/commit/6d334ce) | [transfer.sh (7z)](https://transfer.sh/sgEee/textosaurus-0.9.13-6d334ce-win64.7z) |  
 | Linux | 02-04-2020 07:41:47 | [6d334ce](https://github.com/martinrotter/textosaurus/commit/6d334ce) | [transfer.sh](https://transfer.sh/CTk7A/textosaurus-master-6d334ce-linux64.AppImage) |  
 | Mac OS X | 01-08-2020 13:26:27 | [5faf29d](https://github.com/martinrotter/textosaurus/commit/5faf29d) | [transfer.sh](Could not save metadata) |  
